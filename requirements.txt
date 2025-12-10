@@ -1,0 +1,10 @@
+streamlit
+sqlalchemy
+python-docx
+python-pptx
+pandas
+openpyxl
+sentence-transformers
+faiss-cpu
+requests
+python-dateutil
